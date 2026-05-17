@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__supabase__list_tables",
+      "mcp__supabase__get_project_url",
+      "Bash(networksetup -getairportnetwork en0)",
+      "Bash(/System/Library/PrivateFrameworks/Apple80211.framework/Versions/Current/Resources/airport -I)"
+    ]
+  },
+  "enabledMcpjsonServers": [
+    "shadcn",
+    "supabase"
+  ]
+}
