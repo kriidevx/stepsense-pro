@@ -3,8 +3,8 @@
 #include <ArduinoJson.h>
 
 // ── Credentials ───────────────────────────────────────────────────────────────
-const char* WIFI_SSID = "Bots 2.4";
-const char* WIFI_PASS = "9880310110";
+const char* WIFI_SSID = "<YOUR_WIFI_SSID>";
+const char* WIFI_PASS = "<YOUR_WIFI_PASSWORD>";
 const char* SUPABASE_KEY =
   "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InJmemlwYWJzaHhwdXl6b3Vwd2J3Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzgzMTUxMTQsImV4cCI6MjA5Mzg5MTExNH0.oM67P07W2NVxDH31o6NSmQPLqkXeSX2MYvYEgu1T2Bs";
 
